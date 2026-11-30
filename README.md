@@ -12,4 +12,4 @@
 - Светлая и тёмная темы, автоматический режим по настройкам системы и сохранение выбранной темы.
 - Локальные шрифты и отложенная загрузка изображений галереи.
 
-[Репозиторий проекта](https://github.com/NexusWarrior/slozhno-sosredotochitsya-ad)
+https://github.com/NexusWarrior/slozhno-sosredotochitsya-ad
