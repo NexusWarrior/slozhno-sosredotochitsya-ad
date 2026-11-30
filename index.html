@@ -4,16 +4,16 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="dark light" />
-    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
-    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="./images/mobile-icon.png" sizes="180x180" />
-    <link rel="stylesheet" href="./fonts/fonts.css" />
-    <link rel="stylesheet" href="./styles/globals.css" />
-    <link rel="stylesheet" href="./styles/variables.css" />
-    <link rel="stylesheet" href="./styles/style.css" />
-    <link rel="stylesheet" href="./styles/dark.css" />
-    <link rel="stylesheet" href="./styles/light.css" />
+    <meta content="dark light" name="color-scheme"/>
+    <link href="./images/favicon.ico" rel="icon" sizes="32x32"/>
+    <link href="./images/favicon.svg" rel="icon" type="image/svg+xml"/>
+    <link href="./images/mobile-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+    <link href="./fonts/fonts.css" rel="stylesheet"/>
+    <link href="./styles/globals.css" rel="stylesheet"/>
+    <link href="./styles/variables.css" rel="stylesheet"/>
+    <link href="./styles/style.css" rel="stylesheet"/>
+    <link href="./styles/dark.css" rel="stylesheet"/>
+    <link href="./styles/light.css" rel="stylesheet"/>
     <title>Сложно сосредоточиться</title>
     <script src="./scripts/script.js"></script>
   </head>
@@ -45,7 +45,7 @@
           </li>
         </ul>
       </nav>
-      <span class="header__rec" aria-hidden="true">REC</span>
+      <span aria-hidden="true" class="header__rec">REC</span>
       <h1 class="hero-title header__title" lang="en">no focus</h1>
       <p class="header__description title-decor">
         <span>Что делать, когда не можешь делать ничего</span>
@@ -63,7 +63,10 @@
               Особенно сложно сосредоточиться, когда задач много и все они — важные.
               Где же легендарная многозадачность, когда она так нужна вам (и всем
               нанимающим менеджерам этого мира)? А дело в том, что её просто не
-              существует. Исследователи <a class="content__link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7075496/" target="_blank" rel="noopener noreferrer">выяснили</a>,
+              существует. Исследователи <a class="content__link"
+                                           href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7075496/"
+                                           rel="noopener noreferrer"
+                                           target="_blank">выяснили</a>,
               что мозгу тяжело концентрироваться даже на двух делах одновременно.
               А когда в поле внимания попадает несколько важных задач, организм
               паникует и выделяет кортизол и адреналин — «гормоны стресса». Из-за
@@ -156,7 +159,8 @@
             <h4 class="card__title card__title_weight_regular title-decor">Прогуляйтесь</h4>
             <p>
               Или даже пробегитесь. Лучше найти парк или лес: один эксперимент
-              <a class="content__link" href="https://doi.org/10.1016/j.jenvp.2015.04.003" target="_blank" rel="noopener noreferrer">показал</a>,
+              <a class="content__link" href="https://doi.org/10.1016/j.jenvp.2015.04.003" rel="noopener noreferrer"
+                 target="_blank">показал</a>,
               что созерцание природы повышает концентрацию, в то время как после
               просмотра городских пейзажей она наоборот понижается. Можно совместить
               прогулку с физическими упражнениями или бегом — так в мозг поступит
@@ -188,11 +192,16 @@
       <section class="section gallery">
         <h2 class="card__title title-decor">А можно в картинках?</h2>
         <div class="gallery__images">
-          <img class="gallery__image gallery__image_subject_sunset" src="./images/sunset.png" alt="Закат над морем и горными островами" width="1500" height="600" loading="lazy" />
-          <img class="gallery__image gallery__image_subject_ice-cream" src="./images/ice-cream.png" alt="Рожки с мороженым и забавными мордочками" width="600" height="600" loading="lazy" />
-          <img class="gallery__image gallery__image_subject_tape" src="./images/tape.png" alt="Розовая аудиокассета на фиолетовом фоне" width="900" height="600" loading="lazy" />
-          <img class="gallery__image gallery__image_subject_books" src="./images/books.png" alt="Стопка книг и кружка с сердцем" width="600" height="600" loading="lazy" />
-          <img class="gallery__image gallery__image_subject_street" src="./images/street.png" alt="Городская улица в сиреневых тонах" width="900" height="600" loading="lazy" />
+          <img alt="Закат над морем и горными островами" class="gallery__image gallery__image_subject_sunset"
+               height="600" loading="lazy" src="./images/sunset.png" width="1500"/>
+          <img alt="Рожки с мороженым и забавными мордочками" class="gallery__image gallery__image_subject_ice-cream"
+               height="600" loading="lazy" src="./images/ice-cream.png" width="600"/>
+          <img alt="Розовая аудиокассета на фиолетовом фоне" class="gallery__image gallery__image_subject_tape"
+               height="600" loading="lazy" src="./images/tape.png" width="900"/>
+          <img alt="Стопка книг и кружка с сердцем" class="gallery__image gallery__image_subject_books"
+               height="600" loading="lazy" src="./images/books.png" width="600"/>
+          <img alt="Городская улица в сиреневых тонах" class="gallery__image gallery__image_subject_street"
+               height="600" loading="lazy" src="./images/street.png" width="900"/>
         </div>
       </section>
     </main>
