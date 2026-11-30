@@ -16,6 +16,7 @@
 
 .decorated-zone {
   position: relative;
+  container-type: inline-size;
   min-block-size: 668px;
   padding: var(--page-padding, 10px);
   block-size: 100vh;
@@ -106,7 +107,7 @@
 
 .hero-title {
   color: var(--title-color, #db00ff);
-  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  font-size: min(clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem), calc(100cqi / 3));
   line-height: 0.825;
 }
 
@@ -195,13 +196,6 @@
 
 /* Раскладка для планшетов */
 @media (width >= 768px) {
-  .page {
-    --page-padding: 20px;
-    --content-padding: 60px;
-    --section-gap: 80px;
-    --gallery-gap: 20px;
-  }
-
   .decorated-zone {
     min-block-size: 768px;
   }

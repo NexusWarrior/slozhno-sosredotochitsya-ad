@@ -20,3 +20,13 @@
   --rec-display: flex;
   --theme-color-scheme: dark;
 }
+
+/* Отступы для планшетов и широких экранов */
+@media (width >= 768px) {
+  :root {
+    --page-padding: 20px;
+    --content-padding: 60px;
+    --section-gap: 80px;
+    --gallery-gap: 20px;
+  }
+}
