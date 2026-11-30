@@ -1,5 +1,190 @@
-/* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
-
 .page {
-  /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  color: var(--text-color, #f1b2ce);
+  background-color: var(--page-background, #000028);
+  background-image: var(--page-background-image, url('../images/cover-image-dark.png'));
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: var(--font-family, monospace);
+  font-size: var(--text-size, 18px);
+  line-height: var(--text-line-height, 1.3);
+}
+
+.decorated-zone {
+  position: relative;
+  min-block-size: 668px;
+  padding: var(--page-padding, 10px);
+  block-size: 100vh;
+}
+
+.decorated-zone::before,
+.decorated-zone::after {
+  position: absolute;
+  inline-size: 25px;
+  block-size: 25px;
+  border-color: var(--decoration-color, #ff0070);
+  border-style: solid;
+  content: '';
+}
+
+.decorated-zone::before {
+  inset-block-start: var(--page-padding, 10px);
+  inset-inline-end: var(--page-padding, 10px);
+  border-width: 1px 1px 0 0;
+}
+
+.decorated-zone::after {
+  inset-block-end: var(--page-padding, 10px);
+  inset-inline-start: var(--page-padding, 10px);
+  border-width: 0 0 1px 1px;
+}
+
+.header {
+  display: grid;
+  grid-template-rows: 1fr auto 1fr;
+  align-items: center;
+}
+
+.header__rec {
+  position: absolute;
+  inset-block-start: var(--page-padding, 10px);
+  inset-inline-end: calc(var(--page-padding, 10px) + 9px);
+  display: var(--rec-display, flex);
+  align-items: center;
+  gap: 10px;
+  color: var(--decoration-color, #ff0070);
+}
+
+.header__rec::after {
+  inline-size: 9px;
+  block-size: 9px;
+  border-radius: 50%;
+  background-color: currentColor;
+  box-shadow: 0 0 4px 2px currentColor;
+  content: '';
+}
+
+.header__theme-menu {
+  justify-self: end;
+}
+
+.header__theme-menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.header__theme-menu-button {
+  display: block;
+  min-inline-size: 70px;
+  padding: 1px 12px 3px;
+  border: 1px solid transparent;
+  color: var(--decoration-color, #ff0070);
+  background: transparent;
+  line-height: 1;
+  text-transform: lowercase;
+  cursor: pointer;
+}
+
+.header__theme-menu-button:hover {
+  border-color: var(--menu-hover-color, rgb(255 0 112 / 0.4));
+}
+
+.header__theme-menu-button:focus-visible {
+  border-block-end-color: currentColor;
+  outline: none;
+}
+
+.header__theme-menu-button_active {
+  border-color: currentColor;
+  pointer-events: none;
+}
+
+.hero-title {
+  color: var(--title-color, #db00ff);
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 0.825;
+}
+
+.header__title {
+  text-shadow: 4px 4px 0 var(--accent-color, #ff0070);
+}
+
+.header__description {
+  font-weight: bold;
+}
+
+.header__description span {
+  display: block;
+}
+
+.title-decor {
+  color: var(--accent-text-color, #000028);
+  background-color: var(--accent-color, #ff0070);
+}
+
+.content {
+  display: grid;
+  gap: var(--section-gap, 50px);
+  padding: var(--content-padding, 40px) var(--page-padding, 10px);
+}
+
+.section,
+.section__cards {
+  display: grid;
+  align-content: start;
+  gap: 20px;
+}
+
+.section__title {
+  color: var(--section-title-color, #ff0070);
+  font-size: inherit;
+}
+
+.card {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+}
+
+.card__title {
+  font-size: inherit;
+}
+
+.card__title_weight_regular {
+  font-weight: normal;
+}
+
+.content__link {
+  text-decoration: none;
+  text-shadow: 2px 2px 0 var(--accent-color, #ff0070);
+}
+
+.content__link:hover {
+  border-block-end: 1px solid currentColor;
+}
+
+.content__link:focus-visible {
+  outline: 1px solid currentColor;
+}
+
+.gallery,
+.gallery__images {
+  display: grid;
+  gap: var(--gallery-gap, 10px);
+}
+
+.gallery__image {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+
+.footer {
+  display: grid;
+  place-items: center;
+}
+
+.footer__title {
+  text-shadow: 2px 2px 0 var(--accent-color, #ff0070);
 }
