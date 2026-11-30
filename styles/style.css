@@ -188,3 +188,95 @@
 .footer__title {
   text-shadow: 2px 2px 0 var(--accent-color, #ff0070);
 }
+
+/* Раскладка для планшетов */
+@media (width >= 768px) {
+  .page {
+    --page-padding: 20px;
+    --content-padding: 60px;
+    --section-gap: 80px;
+    --gallery-gap: 20px;
+  }
+
+  .decorated-zone {
+    min-block-size: 768px;
+  }
+
+  .hero-title {
+    font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  }
+
+  .header__title {
+    margin-inline-start: calc(-1 * var(--page-padding, 20px));
+  }
+
+  .header__description {
+    inline-size: 50%;
+    justify-self: end;
+  }
+
+  .section_type_reasons,
+  .section_type_tips,
+  .section_type_distractions {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .section_type_reasons .section__cards,
+  .section_type_tips .section__cards {
+    grid-column: span 2;
+  }
+
+  .section_type_distractions .section__cards {
+    grid-column: 1 / -1;
+  }
+
+  .gallery__images {
+    grid-template-areas:
+      'sunset sunset ice-cream'
+      'tape books ice-cream'
+      'tape street street';
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .gallery__image {
+    block-size: 100%;
+    min-block-size: 0;
+    object-fit: cover;
+  }
+
+  .gallery__image_subject_sunset {
+    grid-area: sunset;
+  }
+
+  .gallery__image_subject_ice-cream {
+    grid-area: ice-cream;
+  }
+
+  .gallery__image_subject_tape {
+    grid-area: tape;
+  }
+
+  .gallery__image_subject_books {
+    grid-area: books;
+  }
+
+  .gallery__image_subject_street {
+    grid-area: street;
+  }
+}
+
+/* Раскладка для широких экранов */
+@media (width >= 1024px) {
+  .header__theme-menu {
+    align-self: start;
+    justify-self: center;
+  }
+
+  .header__theme-menu-list {
+    flex-direction: row;
+  }
+
+  .section_type_distractions .section__cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
