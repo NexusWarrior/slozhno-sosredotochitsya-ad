@@ -1,3 +1,7 @@
+:root {
+  color-scheme: var(--theme-color-scheme, dark);
+}
+
 .page {
   color: var(--text-color, #f1b2ce);
   background-color: var(--page-background, #000028);
